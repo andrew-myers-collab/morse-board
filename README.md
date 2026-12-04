@@ -1,5 +1,7 @@
 # morse-board
 
+[![ci](https://github.com/andrew-myers-collab/morse-board/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/morse-board/actions/workflows/ci.yml)
+
 A person who cannot speak and has reliable control of only one or two movements (two switches, two keys, or two large screen buttons) needs a fast, low-cost way to say words. This page turns dot and dash presses into text with stated timing rules, expands short word-list codes into full phrases, and speaks the result with the browser's built-in speech. It has no dependencies and no network calls.
 
 ## Quick start
